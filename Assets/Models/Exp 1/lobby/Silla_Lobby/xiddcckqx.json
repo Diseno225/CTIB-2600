@@ -1,0 +1,581 @@
+{
+  "assetCategories": {
+    "surface": {
+      "fabric": {}
+    }
+  },
+  "averageColor": "#000000",
+  "categories": [
+    "surface",
+    "fabric"
+  ],
+  "comp_version": 1,
+  "description": "",
+  "displacementBias": 0.466316,
+  "displacementCalibrationAccuracy": 0.944105,
+  "displacementScale": 0.008998,
+  "environment": {
+    "biome": "undefined",
+    "region": "asia"
+  },
+  "highest_available_res": 8192,
+  "id": "xiddcckqx",
+  "json": {
+    "contentLength": 12883,
+    "uri": "xiddcckqx.json"
+  },
+  "maps": [
+    {
+      "averageColor": "#9B9B9B",
+      "bitDepth": 32,
+      "colorSpace": "sRGB",
+      "contentLength": 118092089,
+      "maxIntensity": 213,
+      "mimeType": "image/x-exr",
+      "minIntensity": 98,
+      "name": "AO",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "ao",
+      "uri": "xiddcckqx_8K_AO.exr"
+    },
+    {
+      "averageColor": "#9B9B9B",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 47267659,
+      "maxIntensity": 213,
+      "mimeType": "image/jpeg",
+      "minIntensity": 98,
+      "name": "AO",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "ao",
+      "uri": "xiddcckqx_8K_AO.jpg"
+    },
+    {
+      "averageColor": "#6B664D",
+      "bitDepth": 16,
+      "colorSpace": "sRGB",
+      "contentLength": 136382288,
+      "maxIntensity": 134,
+      "mimeType": "image/x-exr",
+      "minIntensity": 54,
+      "name": "Basecolor",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "basecolor",
+      "uri": "xiddcckqx_8K_Basecolor.exr"
+    },
+    {
+      "averageColor": "#6B664D",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 55448797,
+      "maxIntensity": 134,
+      "mimeType": "image/jpeg",
+      "minIntensity": 54,
+      "name": "Basecolor",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "basecolor",
+      "uri": "xiddcckqx_8K_Basecolor.jpg"
+    },
+    {
+      "averageColor": "#808080",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 228261154,
+      "maxIntensity": 255,
+      "mimeType": "image/x-exr",
+      "minIntensity": 0,
+      "name": "Bump",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "bump",
+      "uri": "xiddcckqx_8K_Bump.exr"
+    },
+    {
+      "averageColor": "#808080",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 51419075,
+      "maxIntensity": 255,
+      "mimeType": "image/jpeg",
+      "minIntensity": 0,
+      "name": "Bump",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "bump",
+      "uri": "xiddcckqx_8K_Bump.jpg"
+    },
+    {
+      "averageColor": "#FFFFFF",
+      "bitDepth": 32,
+      "colorSpace": "sRGB",
+      "contentLength": 210080109,
+      "maxIntensity": 255,
+      "mimeType": "image/x-exr",
+      "minIntensity": 255,
+      "name": "Cavity",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "cavity",
+      "uri": "xiddcckqx_8K_Cavity.exr"
+    },
+    {
+      "averageColor": "#FFFFFF",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 50202403,
+      "maxIntensity": 255,
+      "mimeType": "image/jpeg",
+      "minIntensity": 255,
+      "name": "Cavity",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "cavity",
+      "uri": "xiddcckqx_8K_Cavity.jpg"
+    },
+    {
+      "averageColor": "#808080",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 46573739,
+      "maxIntensity": 137,
+      "mimeType": "image/x-exr",
+      "minIntensity": 119,
+      "name": "Displacement",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "displacement",
+      "uri": "xiddcckqx_8K_Displacement.exr"
+    },
+    {
+      "averageColor": "#808080",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 23993726,
+      "maxIntensity": 137,
+      "mimeType": "image/jpeg",
+      "minIntensity": 119,
+      "name": "Displacement",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "displacement",
+      "uri": "xiddcckqx_8K_Displacement.jpg"
+    },
+    {
+      "averageColor": "#2E2E2E",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 85298350,
+      "maxIntensity": 65,
+      "mimeType": "image/x-exr",
+      "minIntensity": 28,
+      "name": "Gloss",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "gloss",
+      "uri": "xiddcckqx_8K_Gloss.exr"
+    },
+    {
+      "averageColor": "#2E2E2E",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 41523748,
+      "maxIntensity": 65,
+      "mimeType": "image/jpeg",
+      "minIntensity": 28,
+      "name": "Gloss",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "gloss",
+      "uri": "xiddcckqx_8K_Gloss.jpg"
+    },
+    {
+      "averageColor": "#8080F6",
+      "bitDepth": 16,
+      "colorSpace": "Linear",
+      "contentLength": 127906795,
+      "maxIntensity": 153,
+      "mimeType": "image/x-exr",
+      "minIntensity": 128,
+      "name": "Normal",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "normal",
+      "uri": "xiddcckqx_8K_Normal.exr"
+    },
+    {
+      "averageColor": "#8080F6",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 86917099,
+      "maxIntensity": 153,
+      "mimeType": "image/jpeg",
+      "minIntensity": 128,
+      "name": "Normal",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "normal",
+      "uri": "xiddcckqx_8K_Normal.jpg"
+    },
+    {
+      "averageColor": "#B9B9B9",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 116518175,
+      "maxIntensity": 255,
+      "mimeType": "image/x-exr",
+      "minIntensity": 106,
+      "name": "Opacity",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "opacity",
+      "uri": "xiddcckqx_8K_Opacity.exr"
+    },
+    {
+      "averageColor": "#B9B9B9",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 57054799,
+      "maxIntensity": 255,
+      "mimeType": "image/jpeg",
+      "minIntensity": 106,
+      "name": "Opacity",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "opacity",
+      "uri": "xiddcckqx_8K_Opacity.jpg"
+    },
+    {
+      "averageColor": "#D1D1D1",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 87472783,
+      "maxIntensity": 227,
+      "mimeType": "image/x-exr",
+      "minIntensity": 190,
+      "name": "Roughness",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "roughness",
+      "uri": "xiddcckqx_8K_Roughness.exr"
+    },
+    {
+      "averageColor": "#D1D1D1",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 39942963,
+      "maxIntensity": 227,
+      "mimeType": "image/jpeg",
+      "minIntensity": 190,
+      "name": "Roughness",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "roughness",
+      "uri": "xiddcckqx_8K_Roughness.jpg"
+    },
+    {
+      "averageColor": "#383838",
+      "bitDepth": 16,
+      "colorSpace": "sRGB",
+      "contentLength": 240503800,
+      "maxIntensity": 56,
+      "mimeType": "image/x-exr",
+      "minIntensity": 56,
+      "name": "Specular",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "specular",
+      "uri": "xiddcckqx_8K_Specular.exr"
+    },
+    {
+      "averageColor": "#383838",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 32493145,
+      "maxIntensity": 56,
+      "mimeType": "image/jpeg",
+      "minIntensity": 56,
+      "name": "Specular",
+      "physicalSize": "0.25x0.25",
+      "resolution": "8192x8192",
+      "type": "specular",
+      "uri": "xiddcckqx_8K_Specular.jpg"
+    }
+  ],
+  "meta": [
+    {
+      "key": "scanArea",
+      "name": "Scan Area",
+      "value": "0.25x0.25 m"
+    },
+    {
+      "key": "height",
+      "name": "Height",
+      "value": "0.014 m"
+    },
+    {
+      "key": "tileable",
+      "name": "Tileable",
+      "value": true
+    },
+    {
+      "key": "tiling_directions",
+      "name": "Tiling Directions",
+      "value": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "key": "texelDensity",
+      "name": "Texel Density",
+      "value": "32768 px/m"
+    },
+    {
+      "key": "calibration",
+      "name": "Calibration",
+      "value": "GretagMacbeth ColorChecker Color Rendition Chart"
+    },
+    {
+      "key": "scanner",
+      "name": "Scanner",
+      "value": "MKX"
+    }
+  ],
+  "models": [],
+  "name": "Fabric Clothes Cotton Plain Weave Green",
+  "pack": {
+    "_id": "premium-fabrics",
+    "name": "Premium Fabrics"
+  },
+  "physicalSize": null,
+  "points": 2,
+  "previews": {
+    "images": [
+      {
+        "contentLength": 151353,
+        "resolution": "360x360",
+        "tags": [
+          "thumb"
+        ],
+        "uri": "xiddcckqx_Grid_360.png"
+      },
+      {
+        "contentLength": 207193,
+        "resolution": "420x420",
+        "tags": [
+          "thumb"
+        ],
+        "uri": "xiddcckqx_Grid_420.png"
+      },
+      {
+        "contentLength": 683597,
+        "resolution": "720x720",
+        "tags": [
+          "thumb",
+          "retina"
+        ],
+        "uri": "xiddcckqx_Grid_720.png"
+      },
+      {
+        "contentLength": 1012510,
+        "resolution": "840x840",
+        "tags": [
+          "thumb",
+          "retina"
+        ],
+        "uri": "xiddcckqx_Grid_840.png"
+      },
+      {
+        "contentLength": 1789084,
+        "resolution": "1440x810",
+        "tags": [
+          "preview",
+          "clay"
+        ],
+        "uri": "xiddcckqx_PopupClay_1440.png"
+      },
+      {
+        "contentLength": 3148679,
+        "resolution": "1920x1080",
+        "tags": [
+          "preview",
+          "clay"
+        ],
+        "uri": "xiddcckqx_PopupClay_1920.png"
+      },
+      {
+        "contentLength": 6973283,
+        "resolution": "2880x1620",
+        "tags": [
+          "preview",
+          "clay",
+          "retina"
+        ],
+        "uri": "xiddcckqx_PopupClay_2880.png"
+      },
+      {
+        "contentLength": 11116684,
+        "resolution": "3840x2160",
+        "tags": [
+          "preview",
+          "clay",
+          "retina"
+        ],
+        "uri": "xiddcckqx_PopupClay_3840.png"
+      },
+      {
+        "contentLength": 2991829,
+        "resolution": "1440x810",
+        "tags": [
+          "preview",
+          "tiled"
+        ],
+        "uri": "xiddcckqx_PopupTiled_1440.png"
+      },
+      {
+        "contentLength": 5531839,
+        "resolution": "1920x1080",
+        "tags": [
+          "preview",
+          "tiled"
+        ],
+        "uri": "xiddcckqx_PopupTiled_1920.png"
+      },
+      {
+        "contentLength": 12035397,
+        "resolution": "2880x1620",
+        "tags": [
+          "preview",
+          "tiled",
+          "retina"
+        ],
+        "uri": "xiddcckqx_PopupTiled_2880.png"
+      },
+      {
+        "contentLength": 19907439,
+        "resolution": "3840x2160",
+        "tags": [
+          "preview",
+          "tiled",
+          "retina"
+        ],
+        "uri": "xiddcckqx_PopupTiled_3840.png"
+      },
+      {
+        "contentLength": 2424867,
+        "resolution": "1440x810",
+        "tags": [
+          "preview"
+        ],
+        "uri": "xiddcckqx_Popup_1440.png"
+      },
+      {
+        "contentLength": 4540648,
+        "resolution": "1920x1080",
+        "tags": [
+          "preview"
+        ],
+        "uri": "xiddcckqx_Popup_1920.png"
+      },
+      {
+        "contentLength": 10452929,
+        "resolution": "2880x1620",
+        "tags": [
+          "preview",
+          "retina"
+        ],
+        "uri": "xiddcckqx_Popup_2880.png"
+      },
+      {
+        "contentLength": 17624035,
+        "resolution": "3840x2160",
+        "tags": [
+          "preview",
+          "retina"
+        ],
+        "uri": "xiddcckqx_Popup_3840.png"
+      }
+    ],
+    "relativeSize": "1x1",
+    "scaleReferences": []
+  },
+  "process_date": "2024-04-16 11:06:05",
+  "properties": [],
+  "referencePreviews": {
+    "maps": [],
+    "models": []
+  },
+  "references": [],
+  "revised": false,
+  "revision": 0,
+  "semanticTags": {
+    "asset_type": "surface",
+    "color": [
+      "Green"
+    ],
+    "contains": [
+      "Fabric",
+      "Premium Fabric"
+    ],
+    "country": "Pakistan",
+    "descriptive": [
+      "premium fabric"
+    ],
+    "locations": {
+      "Asia": {
+        "Pakistan": {}
+      }
+    },
+    "maxSize": 0.25,
+    "minSize": 0.25,
+    "name": "Fabric Clothes Cotton Plain Weave Green",
+    "region": "Asia"
+  },
+  "tags": [
+    "green",
+    "fabric",
+    "premium fabric"
+  ],
+  "texelDensity": 32768,
+  "texture_type": "basic",
+  "ue_plugin_archives": [
+    {
+      "contentLength": 367597373,
+      "gltfVersion": "2.0",
+      "tier": 0,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_0/xiddcckqx_tier_0.zip",
+      "version": 1
+    },
+    {
+      "contentLength": 134390543,
+      "gltfVersion": "2.0",
+      "tier": 1,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_1/xiddcckqx_tier_1.zip",
+      "version": 1
+    },
+    {
+      "contentLength": 30713358,
+      "gltfVersion": "2.0",
+      "tier": 2,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_2/xiddcckqx_tier_2.zip",
+      "version": 1
+    },
+    {
+      "contentLength": 2321502,
+      "gltfVersion": "2.0",
+      "tier": 3,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_3/xiddcckqx_tier_3.zip",
+      "version": 1
+    }
+  ],
+  "version": 2
+}
