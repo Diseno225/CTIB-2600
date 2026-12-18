@@ -1,0 +1,486 @@
+{
+  "assetCategories": {
+    "surface": {
+      "wood": {
+        "veneer": {}
+      }
+    }
+  },
+  "averageColor": "#C99D63",
+  "categories": [
+    "surface",
+    "wood",
+    "veneer"
+  ],
+  "comp_version": 1,
+  "description": "",
+  "environment": {
+    "biome": "undefined",
+    "region": "undefined"
+  },
+  "highest_available_res": 8192,
+  "id": "te3ecdyc",
+  "json": {
+    "contentLength": 9947,
+    "uri": "te3ecdyc.json"
+  },
+  "maps": [
+    {
+      "averageColor": "#C99D63",
+      "bitDepth": 16,
+      "colorSpace": "sRGB",
+      "contentLength": 124403308,
+      "maxIntensity": 188,
+      "mimeType": "image/x-exr",
+      "minIntensity": 130,
+      "name": "Basecolor",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "basecolor",
+      "uri": "te3ecdyc_8K_Basecolor.exr"
+    },
+    {
+      "averageColor": "#C99D63",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 42431812,
+      "maxIntensity": 188,
+      "mimeType": "image/jpeg",
+      "minIntensity": 130,
+      "name": "Basecolor",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "basecolor",
+      "uri": "te3ecdyc_8K_Basecolor.jpg"
+    },
+    {
+      "averageColor": "#FEFEFE",
+      "bitDepth": 32,
+      "colorSpace": "sRGB",
+      "contentLength": 110365928,
+      "maxIntensity": 255,
+      "mimeType": "image/x-exr",
+      "minIntensity": 236.36,
+      "name": "Cavity",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "cavity",
+      "uri": "te3ecdyc_8K_Cavity.exr"
+    },
+    {
+      "averageColor": "#FEFEFE",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 16032049,
+      "maxIntensity": 255,
+      "mimeType": "image/jpeg",
+      "minIntensity": 236.36,
+      "name": "Cavity",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "cavity",
+      "uri": "te3ecdyc_8K_Cavity.jpg"
+    },
+    {
+      "averageColor": "#929292",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 56530810,
+      "maxIntensity": 180,
+      "mimeType": "image/x-exr",
+      "minIntensity": 115,
+      "name": "Gloss",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "gloss",
+      "uri": "te3ecdyc_8K_Gloss.exr"
+    },
+    {
+      "averageColor": "#929292",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 21622902,
+      "maxIntensity": 180,
+      "mimeType": "image/jpeg",
+      "minIntensity": 115,
+      "name": "Gloss",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "gloss",
+      "uri": "te3ecdyc_8K_Gloss.jpg"
+    },
+    {
+      "averageColor": "#8181FF",
+      "bitDepth": 16,
+      "colorSpace": "Linear",
+      "contentLength": 73635825,
+      "maxIntensity": 146,
+      "mimeType": "image/x-exr",
+      "minIntensity": 140,
+      "name": "Normal",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "normal",
+      "uri": "te3ecdyc_8K_Normal.exr"
+    },
+    {
+      "averageColor": "#8181FF",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 12537699,
+      "maxIntensity": 146,
+      "mimeType": "image/jpeg",
+      "minIntensity": 140,
+      "name": "Normal",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "normal",
+      "uri": "te3ecdyc_8K_Normal.jpg"
+    },
+    {
+      "averageColor": "#6D6D6D",
+      "bitDepth": 32,
+      "colorSpace": "sRGB",
+      "contentLength": 57277958,
+      "maxIntensity": 140,
+      "mimeType": "image/x-exr",
+      "minIntensity": 75,
+      "name": "Roughness",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "roughness",
+      "uri": "te3ecdyc_8K_Roughness.exr"
+    },
+    {
+      "averageColor": "#6D6D6D",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 21785158,
+      "maxIntensity": 140,
+      "mimeType": "image/jpeg",
+      "minIntensity": 75,
+      "name": "Roughness",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "roughness",
+      "uri": "te3ecdyc_8K_Roughness.jpg"
+    },
+    {
+      "averageColor": "#383838",
+      "bitDepth": 16,
+      "colorSpace": "sRGB",
+      "contentLength": 94410755,
+      "maxIntensity": 60,
+      "mimeType": "image/x-exr",
+      "minIntensity": 52,
+      "name": "Specular",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "specular",
+      "uri": "te3ecdyc_8K_Specular.exr"
+    },
+    {
+      "averageColor": "#383838",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 7663003,
+      "maxIntensity": 60,
+      "mimeType": "image/jpeg",
+      "minIntensity": 52,
+      "name": "Specular",
+      "physicalSize": "1x2",
+      "resolution": "4096x8192",
+      "type": "specular",
+      "uri": "te3ecdyc_8K_Specular.jpg"
+    }
+  ],
+  "meta": [
+    {
+      "key": "scanArea",
+      "name": "Scan Area",
+      "value": "1x2 m"
+    },
+    {
+      "key": "height",
+      "name": "Height",
+      "value": "20 m"
+    },
+    {
+      "key": "tileable",
+      "name": "Tileable",
+      "value": true
+    },
+    {
+      "key": "texelDensity",
+      "name": "Texel Density",
+      "value": "4096 px/m"
+    },
+    {
+      "key": "calibration",
+      "name": "Calibration",
+      "value": "GretagMacbeth ColorChecker Color Rendition Chart"
+    },
+    {
+      "key": "scanner",
+      "name": "Scanner",
+      "value": "MKX"
+    }
+  ],
+  "models": [],
+  "name": "Cedar Veneer",
+  "pack": {
+    "_id": "ultimate-wood-veneers",
+    "name": "Ultimate Wood Veneers"
+  },
+  "physicalSize": null,
+  "points": 2,
+  "previews": {
+    "images": [
+      {
+        "contentLength": 229088,
+        "resolution": "360x360",
+        "tags": [
+          "thumb"
+        ],
+        "uri": "te3ecdyc_Grid_360.png"
+      },
+      {
+        "contentLength": 308898,
+        "resolution": "420x420",
+        "tags": [
+          "thumb"
+        ],
+        "uri": "te3ecdyc_Grid_420.png"
+      },
+      {
+        "contentLength": 908820,
+        "resolution": "720x720",
+        "tags": [
+          "thumb",
+          "retina"
+        ],
+        "uri": "te3ecdyc_Grid_720.png"
+      },
+      {
+        "contentLength": 1237523,
+        "resolution": "840x840",
+        "tags": [
+          "thumb",
+          "retina"
+        ],
+        "uri": "te3ecdyc_Grid_840.png"
+      },
+      {
+        "contentLength": 1833050,
+        "resolution": "1440x768",
+        "tags": [
+          "preview",
+          "clay"
+        ],
+        "uri": "te3ecdyc_PopupClay_1440.png"
+      },
+      {
+        "contentLength": 3392497,
+        "resolution": "1920x1080",
+        "tags": [
+          "preview",
+          "clay"
+        ],
+        "uri": "te3ecdyc_PopupClay_1920.png"
+      },
+      {
+        "contentLength": 7243920,
+        "resolution": "2880x1536",
+        "tags": [
+          "preview",
+          "clay",
+          "retina"
+        ],
+        "uri": "te3ecdyc_PopupClay_2880.png"
+      },
+      {
+        "contentLength": 13658205,
+        "resolution": "3840x2160",
+        "tags": [
+          "preview",
+          "clay",
+          "retina"
+        ],
+        "uri": "te3ecdyc_PopupClay_3840.png"
+      },
+      {
+        "contentLength": 2805145,
+        "resolution": "1440x768",
+        "tags": [
+          "preview",
+          "tiled"
+        ],
+        "uri": "te3ecdyc_PopupTiled_1440.png"
+      },
+      {
+        "contentLength": 5118662,
+        "resolution": "1920x1080",
+        "tags": [
+          "preview",
+          "tiled"
+        ],
+        "uri": "te3ecdyc_PopupTiled_1920.png"
+      },
+      {
+        "contentLength": 10839462,
+        "resolution": "2880x1536",
+        "tags": [
+          "preview",
+          "tiled",
+          "retina"
+        ],
+        "uri": "te3ecdyc_PopupTiled_2880.png"
+      },
+      {
+        "contentLength": 20300046,
+        "resolution": "3840x2160",
+        "tags": [
+          "preview",
+          "tiled",
+          "retina"
+        ],
+        "uri": "te3ecdyc_PopupTiled_3840.png"
+      },
+      {
+        "contentLength": 2789746,
+        "resolution": "1440x768",
+        "tags": [
+          "preview"
+        ],
+        "uri": "te3ecdyc_Popup_1440.png"
+      },
+      {
+        "contentLength": 5213377,
+        "resolution": "1920x1080",
+        "tags": [
+          "preview"
+        ],
+        "uri": "te3ecdyc_Popup_1920.png"
+      },
+      {
+        "contentLength": 11303883,
+        "resolution": "2880x1536",
+        "tags": [
+          "preview",
+          "retina"
+        ],
+        "uri": "te3ecdyc_Popup_2880.png"
+      },
+      {
+        "contentLength": 21713616,
+        "resolution": "3840x2160",
+        "tags": [
+          "preview",
+          "retina"
+        ],
+        "uri": "te3ecdyc_Popup_3840.png"
+      }
+    ],
+    "relativeSize": "1x1",
+    "scaleReferences": []
+  },
+  "process_date": "2024-04-17 10:49:00",
+  "properties": [],
+  "referencePreviews": {
+    "maps": [],
+    "models": []
+  },
+  "references": [],
+  "revised": false,
+  "revision": 0,
+  "semanticTags": {
+    "3d_mesh": [],
+    "architectural_style": {},
+    "asset_type": "surface",
+    "contains": [
+      "veneer",
+      "cedar wood"
+    ],
+    "descriptive": [
+      "smooth",
+      " clean",
+      " polished"
+    ],
+    "environment": [
+      "urban"
+    ],
+    "industry": [
+      "archviz",
+      "games",
+      "VFX"
+    ],
+    "interior_exterior": [
+      "interior"
+    ],
+    "latin_name": [],
+    "locations": {
+      "Global": {
+        "Global": {}
+      }
+    },
+    "maxSize": 2,
+    "minSize": 1,
+    "name": "Cedar Veneer",
+    "orientation": [
+      "floor"
+    ],
+    "resolution": 8192,
+    "season": [],
+    "state": [
+      "new"
+    ],
+    "subject_matter": "manmade",
+    "theme": [
+      "decorative",
+      " furniture"
+    ]
+  },
+  "tags": [
+    "cedrus deodara",
+    "veneer",
+    "wood",
+    "archviz"
+  ],
+  "texelDensity": 4096,
+  "texture_type": "basic",
+  "ue_plugin_archives": [
+    {
+      "contentLength": 129314108,
+      "gltfVersion": "2.0",
+      "tier": 0,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_0/te3ecdyc_tier_0.zip",
+      "version": 1
+    },
+    {
+      "contentLength": 35166583,
+      "gltfVersion": "2.0",
+      "tier": 1,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_1/te3ecdyc_tier_1.zip",
+      "version": 1
+    },
+    {
+      "contentLength": 8583592,
+      "gltfVersion": "2.0",
+      "tier": 2,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_2/te3ecdyc_tier_2.zip",
+      "version": 1
+    },
+    {
+      "contentLength": 584089,
+      "gltfVersion": "2.0",
+      "tier": 3,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_3/te3ecdyc_tier_3.zip",
+      "version": 1
+    }
+  ],
+  "version": 2
+}
