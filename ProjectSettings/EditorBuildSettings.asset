@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/INTRO 1.unity
+    guid: 54016229c8d0c19438629a862859a196
+  - enabled: 1
+    path: Assets/Scenes/SceneLoader.unity
+    guid: 85362989a741f7545aab73c14f8094ef
+  - enabled: 1
+    path: Assets/Scenes/INTRO 2.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/SceneLoader 1.unity
+    guid: 1d49de1fa24e1c941a771ab9191981e4
+  - enabled: 1
+    path: Assets/Scenes/ATERRIZAJE.unity
+    guid: cae0b8f970b87e349b7b7969a443a1ad
+  - enabled: 1
+    path: Assets/Scenes/PARQUE.unity
+    guid: b4c09bf17f83d1245a5f4f3c1f938677
+  - enabled: 1
+    path: Assets/Scenes/LOBBY.unity
+    guid: ee79b67065988364685e72d782b84352
+  - enabled: 1
+    path: Assets/Scenes/CARGA2.unity
+    guid: da75fce48a56a344d98a4c6362a3d119
+  - enabled: 1
+    path: Assets/Scenes/COWORKING.unity
+    guid: a629b853bba1226408f9105c565420a9
+  - enabled: 1
+    path: Assets/Scenes/CARGA3.unity
+    guid: ec6bf3c19cabb10469c1395762787e6a
+  - enabled: 1
+    path: Assets/Scenes/LABORATORIO.unity
+    guid: 684b5cd769159cc4587312557114adf3
+  - enabled: 1
+    path: Assets/Scenes/CARGA4.unity
+    guid: 7716d69a5ef594c42ac5e8dc58fd1516
+  - enabled: 1
+    path: Assets/Scenes/ELEVADOR.unity
+    guid: 20e3fdbbe331b6a42b7fafbdf44e6780
+  - enabled: 1
+    path: Assets/Scenes/FINAL.unity
+    guid: 0fc06c7c84d84df41a79a040d770af02
+  - enabled: 1
+    path: Assets/Scenes/FINAL 2.unity
+    guid: 9d594c5aae3be4945815de1db2eb9d9c
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: d169f9e354aac5f46ae9fed91abbfc43, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 9bada058e14f4b6418b6050bad5121cf, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 78c4123b2a0fb6a43902d8ab5e5ffddd, type: 2}
